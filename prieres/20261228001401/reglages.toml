@@ -1,0 +1,484 @@
+[ville]
+groupe = "Lieu et calcul"
+nom = "Ville"
+type = "liste"
+options = "Paris|Aix-en-Provence|Amiens|Angers|Annecy|Argenteuil|Avignon|Bayonne|Besançon|Bordeaux|Brest|Caen|Cergy|Chambéry|Clermont-Ferrand|Créteil|Dijon|Dunkerque|Évry|Grenoble|La Rochelle|Le Havre|Le Mans|Lille|Limoges|Lyon|Mantes-la-Jolie|Marseille|Meaux|Metz|Montpellier|Montreuil|Mulhouse|Nancy|Nanterre|Nantes|Nice|Nîmes|Orléans|Pau|Perpignan|Poitiers|Reims|Rennes|Roubaix|Rouen|Saint-Denis|Saint-Étienne|Strasbourg|Toulon|Toulouse|Tourcoing|Tours|Troyes|Valence|Versailles|Abidjan|Agadir|Alger|Amsterdam|Anvers|Bamako|Barcelone|Berlin|Bruxelles|Casablanca|Charleroi|Constantine|Dakar|Doha|Dubaï|Fès|Francfort|Genève|Istanbul|La Mecque|Lausanne|Le Caire|Liège|Londres|Luxembourg|Madrid|Marrakech|Médine|Milan|Montréal|Moroni|Oran|Oujda|Rabat|Rome|Sfax|Tanger|Tunis|Zurich|personnalisee:Personnalisée"
+defaut = "Paris"
+
+[methode]
+groupe = "Lieu et calcul"
+nom = "Méthode"
+type = "choix"
+options = "moonsighting:Moonsighting|angles_12_12:Angle 12°|angles_15_15:Angle 15°|angles_18_17:Angle 18° / 17°"
+defaut = "moonsighting"
+
+[asr]
+groupe = "Lieu et calcul"
+nom = "Asr"
+type = "choix"
+options = "shafi:Standard|hanafi:Hanafite"
+defaut = "shafi"
+
+[decalage_hegire]
+groupe = "Lieu et calcul"
+nom = "Décalage hégirien"
+type = "nombre"
+min = "-2"
+max = "2"
+pas = "1"
+unite = "j"
+defaut = "0"
+
+[page.fajr]
+groupe = "Prières"
+nom = "Fajr"
+type = "page"
+resume_vide = "Notification"
+
+[page.dhuhr]
+groupe = "Prières"
+nom = "Dhuhr"
+type = "page"
+resume_vide = "Notification"
+
+[page.asr]
+groupe = "Prières"
+nom = "Asr"
+type = "page"
+resume_vide = "Notification"
+
+[page.maghrib]
+groupe = "Prières"
+nom = "Maghrib"
+type = "page"
+resume_vide = "Notification"
+
+[page.isha]
+groupe = "Prières"
+nom = "Isha"
+type = "page"
+resume_vide = "Notification"
+
+[notifications]
+groupe = "Son et notifications"
+nom = "Notifications"
+type = "interrupteur"
+defaut = "oui"
+
+[adhan_volume]
+groupe = "Son et notifications"
+nom = "Volume de l'adhan"
+type = "nombre"
+min = "10"
+max = "100"
+pas = "10"
+unite = "%"
+defaut = "70"
+
+[adhan_plein_ecran]
+groupe = "Son et notifications"
+nom = "Son en plein écran"
+type = "interrupteur"
+defaut = "non"
+
+[ouvrir_sons]
+groupe = "Son et notifications"
+nom = "Ouvrir le dossier des sons"
+type = "action"
+code = "30"
+icone = "dossier"
+
+[notification.fajr]
+page = "page.fajr"
+groupe = "Notification"
+nom = "Activée"
+type = "interrupteur"
+resume_non = "Désactivée"
+defaut = "oui"
+
+[rappel.fajr]
+page = "page.fajr"
+groupe = "Notification"
+nom = "Rappel avant"
+type = "choix"
+options = "0:Aucun|5:5 min|10:10 min|15:15 min|30:30 min"
+defaut = "0"
+
+[adhan.fajr]
+page = "page.fajr"
+groupe = "Adhan"
+nom = "Activé"
+type = "interrupteur"
+resume = "Adhan"
+defaut = "oui"
+
+[adhan_son.fajr]
+page = "page.fajr"
+groupe = "Adhan"
+nom = "Son"
+type = "liste"
+options = "auto:Automatique"
+dossier = "sons"
+extensions = "mp3|wav|m4a"
+defaut = "auto"
+
+[ecouter_adhan.fajr]
+page = "page.fajr"
+groupe = "Adhan"
+nom = "Écouter"
+type = "action"
+code = "11"
+icone = "lecture"
+
+[dua.fajr]
+page = "page.fajr"
+groupe = "Dua après l'adhan"
+nom = "Activée"
+type = "interrupteur"
+resume = "dua"
+defaut = "non"
+
+[dua_son.fajr]
+page = "page.fajr"
+groupe = "Dua après l'adhan"
+nom = "Son"
+type = "liste"
+options = "auto:Automatique"
+dossier = "sons"
+extensions = "mp3|wav|m4a"
+defaut = "auto"
+
+[ecouter_dua.fajr]
+page = "page.fajr"
+groupe = "Dua après l'adhan"
+nom = "Écouter"
+type = "action"
+code = "21"
+icone = "lecture"
+
+[ajustement.fajr]
+page = "page.fajr"
+groupe = "Horaire"
+nom = "Ajustement"
+type = "nombre"
+min = "-30"
+max = "30"
+pas = "1"
+unite = "min"
+defaut = "0"
+
+[notification.dhuhr]
+page = "page.dhuhr"
+groupe = "Notification"
+nom = "Activée"
+type = "interrupteur"
+resume_non = "Désactivée"
+defaut = "oui"
+
+[rappel.dhuhr]
+page = "page.dhuhr"
+groupe = "Notification"
+nom = "Rappel avant"
+type = "choix"
+options = "0:Aucun|5:5 min|10:10 min|15:15 min|30:30 min"
+defaut = "0"
+
+[adhan.dhuhr]
+page = "page.dhuhr"
+groupe = "Adhan"
+nom = "Activé"
+type = "interrupteur"
+resume = "Adhan"
+defaut = "oui"
+
+[adhan_son.dhuhr]
+page = "page.dhuhr"
+groupe = "Adhan"
+nom = "Son"
+type = "liste"
+options = "auto:Automatique"
+dossier = "sons"
+extensions = "mp3|wav|m4a"
+defaut = "auto"
+
+[ecouter_adhan.dhuhr]
+page = "page.dhuhr"
+groupe = "Adhan"
+nom = "Écouter"
+type = "action"
+code = "12"
+icone = "lecture"
+
+[dua.dhuhr]
+page = "page.dhuhr"
+groupe = "Dua après l'adhan"
+nom = "Activée"
+type = "interrupteur"
+resume = "dua"
+defaut = "non"
+
+[dua_son.dhuhr]
+page = "page.dhuhr"
+groupe = "Dua après l'adhan"
+nom = "Son"
+type = "liste"
+options = "auto:Automatique"
+dossier = "sons"
+extensions = "mp3|wav|m4a"
+defaut = "auto"
+
+[ecouter_dua.dhuhr]
+page = "page.dhuhr"
+groupe = "Dua après l'adhan"
+nom = "Écouter"
+type = "action"
+code = "22"
+icone = "lecture"
+
+[ajustement.dhuhr]
+page = "page.dhuhr"
+groupe = "Horaire"
+nom = "Ajustement"
+type = "nombre"
+min = "-30"
+max = "30"
+pas = "1"
+unite = "min"
+defaut = "0"
+
+[notification.asr]
+page = "page.asr"
+groupe = "Notification"
+nom = "Activée"
+type = "interrupteur"
+resume_non = "Désactivée"
+defaut = "oui"
+
+[rappel.asr]
+page = "page.asr"
+groupe = "Notification"
+nom = "Rappel avant"
+type = "choix"
+options = "0:Aucun|5:5 min|10:10 min|15:15 min|30:30 min"
+defaut = "0"
+
+[adhan.asr]
+page = "page.asr"
+groupe = "Adhan"
+nom = "Activé"
+type = "interrupteur"
+resume = "Adhan"
+defaut = "oui"
+
+[adhan_son.asr]
+page = "page.asr"
+groupe = "Adhan"
+nom = "Son"
+type = "liste"
+options = "auto:Automatique"
+dossier = "sons"
+extensions = "mp3|wav|m4a"
+defaut = "auto"
+
+[ecouter_adhan.asr]
+page = "page.asr"
+groupe = "Adhan"
+nom = "Écouter"
+type = "action"
+code = "13"
+icone = "lecture"
+
+[dua.asr]
+page = "page.asr"
+groupe = "Dua après l'adhan"
+nom = "Activée"
+type = "interrupteur"
+resume = "dua"
+defaut = "non"
+
+[dua_son.asr]
+page = "page.asr"
+groupe = "Dua après l'adhan"
+nom = "Son"
+type = "liste"
+options = "auto:Automatique"
+dossier = "sons"
+extensions = "mp3|wav|m4a"
+defaut = "auto"
+
+[ecouter_dua.asr]
+page = "page.asr"
+groupe = "Dua après l'adhan"
+nom = "Écouter"
+type = "action"
+code = "23"
+icone = "lecture"
+
+[ajustement.asr]
+page = "page.asr"
+groupe = "Horaire"
+nom = "Ajustement"
+type = "nombre"
+min = "-30"
+max = "30"
+pas = "1"
+unite = "min"
+defaut = "0"
+
+[notification.maghrib]
+page = "page.maghrib"
+groupe = "Notification"
+nom = "Activée"
+type = "interrupteur"
+resume_non = "Désactivée"
+defaut = "oui"
+
+[rappel.maghrib]
+page = "page.maghrib"
+groupe = "Notification"
+nom = "Rappel avant"
+type = "choix"
+options = "0:Aucun|5:5 min|10:10 min|15:15 min|30:30 min"
+defaut = "0"
+
+[adhan.maghrib]
+page = "page.maghrib"
+groupe = "Adhan"
+nom = "Activé"
+type = "interrupteur"
+resume = "Adhan"
+defaut = "oui"
+
+[adhan_son.maghrib]
+page = "page.maghrib"
+groupe = "Adhan"
+nom = "Son"
+type = "liste"
+options = "auto:Automatique"
+dossier = "sons"
+extensions = "mp3|wav|m4a"
+defaut = "auto"
+
+[ecouter_adhan.maghrib]
+page = "page.maghrib"
+groupe = "Adhan"
+nom = "Écouter"
+type = "action"
+code = "14"
+icone = "lecture"
+
+[dua.maghrib]
+page = "page.maghrib"
+groupe = "Dua après l'adhan"
+nom = "Activée"
+type = "interrupteur"
+resume = "dua"
+defaut = "non"
+
+[dua_son.maghrib]
+page = "page.maghrib"
+groupe = "Dua après l'adhan"
+nom = "Son"
+type = "liste"
+options = "auto:Automatique"
+dossier = "sons"
+extensions = "mp3|wav|m4a"
+defaut = "auto"
+
+[ecouter_dua.maghrib]
+page = "page.maghrib"
+groupe = "Dua après l'adhan"
+nom = "Écouter"
+type = "action"
+code = "24"
+icone = "lecture"
+
+[ajustement.maghrib]
+page = "page.maghrib"
+groupe = "Horaire"
+nom = "Ajustement"
+type = "nombre"
+min = "-30"
+max = "30"
+pas = "1"
+unite = "min"
+defaut = "0"
+
+[notification.isha]
+page = "page.isha"
+groupe = "Notification"
+nom = "Activée"
+type = "interrupteur"
+resume_non = "Désactivée"
+defaut = "oui"
+
+[rappel.isha]
+page = "page.isha"
+groupe = "Notification"
+nom = "Rappel avant"
+type = "choix"
+options = "0:Aucun|5:5 min|10:10 min|15:15 min|30:30 min"
+defaut = "0"
+
+[adhan.isha]
+page = "page.isha"
+groupe = "Adhan"
+nom = "Activé"
+type = "interrupteur"
+resume = "Adhan"
+defaut = "oui"
+
+[adhan_son.isha]
+page = "page.isha"
+groupe = "Adhan"
+nom = "Son"
+type = "liste"
+options = "auto:Automatique"
+dossier = "sons"
+extensions = "mp3|wav|m4a"
+defaut = "auto"
+
+[ecouter_adhan.isha]
+page = "page.isha"
+groupe = "Adhan"
+nom = "Écouter"
+type = "action"
+code = "15"
+icone = "lecture"
+
+[dua.isha]
+page = "page.isha"
+groupe = "Dua après l'adhan"
+nom = "Activée"
+type = "interrupteur"
+resume = "dua"
+defaut = "oui"
+
+[dua_son.isha]
+page = "page.isha"
+groupe = "Dua après l'adhan"
+nom = "Son"
+type = "liste"
+options = "auto:Automatique"
+dossier = "sons"
+extensions = "mp3|wav|m4a"
+defaut = "auto"
+
+[ecouter_dua.isha]
+page = "page.isha"
+groupe = "Dua après l'adhan"
+nom = "Écouter"
+type = "action"
+code = "25"
+icone = "lecture"
+
+[ajustement.isha]
+page = "page.isha"
+groupe = "Horaire"
+nom = "Ajustement"
+type = "nombre"
+min = "-30"
+max = "30"
+pas = "1"
+unite = "min"
+defaut = "0"

@@ -1,0 +1,13 @@
+[actualisation]
+groupe = "Mesures"
+nom = "Actualisation"
+type = "choix"
+options = "1:1 s|2:2 s|5:5 s"
+defaut = "2"
+
+[alerte_orange]
+groupe = "Mesures"
+nom = "Alerte orange"
+type = "choix"
+options = "70:70 %|85:85 %|95:95 %"
+defaut = "85"
