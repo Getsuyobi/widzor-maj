@@ -1,0 +1,6 @@
+id = "cpu-ram"
+nom = "CPU / RAM"
+exe = "cpu-ram.exe"
+couleur = "#30D158"
+glyphe = "E9D9"
+internet = false

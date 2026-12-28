@@ -1,0 +1,6 @@
+id = "prieres"
+nom = "Prières"
+exe = "prieres.exe"
+couleur = "#0A84FF"
+glyphe = "E708"
+internet = false

@@ -1,0 +1,32 @@
+[lignes]
+groupe = "Affichage"
+nom = "Lignes affichées"
+type = "choix"
+options = "4|6|8|10"
+defaut = "6"
+
+[ranger_cochees]
+groupe = "Affichage"
+nom = "Ranger les tâches cochées en bas"
+type = "interrupteur"
+defaut = "oui"
+
+[masquer_cochees]
+groupe = "Affichage"
+nom = "Masquer les tâches cochées"
+type = "interrupteur"
+defaut = "non"
+
+[raccourci]
+groupe = "Raccourci"
+nom = "Ajouter une note"
+type = "liste"
+options = "ctrl-alt-n:Ctrl + Alt + N|ctrl-alt-espace:Ctrl + Alt + Espace|ctrl-maj-espace:Ctrl + Maj + Espace|alt-maj-n:Alt + Maj + N|ctrl-alt-b:Ctrl + Alt + B|win-alt-n:Windows + Alt + N|aucun:Désactivé"
+defaut = "ctrl-alt-n"
+
+[ouvrir_dossier]
+groupe = "Fichier"
+nom = "Ouvrir le dossier des notes"
+type = "action"
+code = "10"
+icone = "dossier"
