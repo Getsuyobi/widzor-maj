@@ -1,4 +1,6 @@
-signature=33e8aeb4cb55deae0ee0ebdbf9550c455da68157fa1f3c5ad592b676c4436eccafc20652fbbaf1d1a02707c67ca0b134769fc020b1c04624c1ffda7a8e4e8b90
+signature=6177c27f008f41ed0a8659e40e8310ff26a3f90ea7e891d17d04e40a8d313643a6efba5f8164eb34c2c8a79bd706f194598deaa744aa0dd7dcd2a94cd406b939
 format=nouveaux-1
-serie=20261228204224
+serie=20261228213338
 widget=cpu-ram,30D158,E9D9,CPU / RAM,État du PC
+widget=notes,BF5AF2,E70B,Notes,Notes et cases
+depart=notes,reglages.txt,20261228213338,29,d148947da736e8c1677159df0f7c0cbede77b25842401d193cf8a30ecb960cc4

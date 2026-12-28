@@ -1,0 +1,2 @@
+lignes=4
+masquer_cochees=non
