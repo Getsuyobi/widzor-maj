@@ -1,0 +1,6 @@
+id = "notes"
+nom = "Notes"
+exe = "notes.exe"
+couleur = "#BF5AF2"
+glyphe = "E70B"
+internet = false
